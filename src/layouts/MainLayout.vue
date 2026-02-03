@@ -8,16 +8,6 @@
       }"
     >
       <q-toolbar class="full-height q-pa-none">
-        <q-toolbar-title
-          v-if="leftDrawerOpen"
-          class="row justify-center items-center full-height q-pa-none"
-          :style="{
-            flex: ` 0 0 ${px(SIDEBAR_WIDTH)}`,
-          }"
-        >
-          <brand-logo />
-        </q-toolbar-title>
-
         <!-- sidebar toggle -->
         <q-btn dense flat icon="menu" class="q-ml-sm" @click="toggleLeftDrawer" />
 
@@ -78,7 +68,6 @@
 <script setup>
 import { ref } from "vue";
 import { HEADER_HEIGHT, SIDEBAR_WIDTH } from "src/lib/vars";
-import BrandLogo from "src/components/BrandLogo.vue";
 import sidebarLinks from "src/lib/sidebar-links";
 import NavItem from "src/components/sidebar-nav/NavItem.vue";
 import NavItemExpanded from "src/components/sidebar-nav/NavItemExpanded.vue";

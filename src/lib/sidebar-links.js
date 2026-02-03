@@ -19,36 +19,4 @@
  *  - the 'children' elements use the same template
  */
 
-export default [
-  {
-    title: "Home",
-    icon: "home",
-    to: { name: "Home" },
-  },
-
-  {
-    title: "External Link",
-    icon: "link",
-    href: "https://quasar.dev",
-    target: "_blank",
-  },
-
-  {
-    title: "Submenu",
-    icon: "menu",
-    children: [
-      {
-        title: "Home",
-        icon: "home",
-        to: { name: "Home" },
-      },
-
-      {
-        title: "External Link",
-        icon: "link",
-        href: "https://quasar.dev",
-        target: "_blank",
-      },
-    ],
-  },
-];
+export default [];
